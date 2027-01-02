@@ -1,43 +1,47 @@
-
-![Header Image](meta/banner.png)
-
-### Hello there 👋
-
-I'm a technology fan and I love to explore as many fields as I can, such as Development, Cybersecurity or Artificial Intelligence. You can see what I am up to on [lucferbux.dev](https://lucferbux.dev). Feel free to contact me on [LinkedIn](https://www.linkedin.com/in/lucferbux/).
-
-
-## Contributions
-
+<p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lucferbux/lucferbux/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lucferbux/lucferbux/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/lucferbux/lucferbux/output/github-contribution-grid-snake.svg">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-dark-mobile.svg">
+  <source media="(max-width: 600px)" srcset="assets/hero-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img width="100%" alt="Lucas Fernández, tech lead at Red Hat OpenShift AI. I build the platform that takes AI models to production on Kubernetes." src="assets/hero-light.svg">
 </picture>
+</p>
 
+I have spent the last five years at Red Hat building [OpenShift AI](https://github.com/opendatahub-io/odh-dashboard), from an eight-person prototype to a product. I work on the platform underneath it: Kubernetes operators, Go services, model serving and the console that brings them together. In my own time I make native apps, and I teach.
 
-## What I'm working on
+[Website](https://lucferbux.dev) · [Writing](https://lucferbux.dev/en/blog) · [LinkedIn](https://www.linkedin.com/in/lucferbux/)
 
-- 🌐 [lucferbux-react](https://github.com/lucferbux/lucferbux-react): my website, with React, Vite and Firebase.
-- 🔐 [TOTP](https://github.com/lucferbux/TOTP): a native authenticator for iPhone, iPad and Mac, with only Apple frameworks.
-- 💧 [embalse-san-juan](https://github.com/lucferbux/embalse-san-juan): iOS and Android apps with the live state of the San Juan reservoir.
-- 🎤 [Ultrastar-Songs](https://github.com/lucferbux/Ultrastar-Songs): a companion app for UltraStar karaoke nights.
-- 🟥 [odh-dashboard](https://github.com/opendatahub-io/odh-dashboard): the Open Data Hub dashboard, my day job at Red Hat.
+### Open source
 
-## Teaching
+- **[OpenShift AI dashboard](https://github.com/opendatahub-io/odh-dashboard)**: I lead its modular platform, where each AI product ships as an independent module.
+- **[Kubeflow Hub](https://github.com/kubeflow/hub)**: approver of the UI, and one of the top 20 Kubeflow contributors in 2025.
+- **[Modular Architecture](https://github.com/opendatahub-io/mod-arch-library)**: the shared library those modules are built on, published on npm.
+- **[HomePWN](https://github.com/Telefonica/HomePWN)**: a pentesting toolkit for IoT devices, from my security research years at Telefónica.
 
-- [Taller Proyecto Web](https://github.com/lucferbux/Taller-Docusaurus): a full-stack project in several sessions, from [front-end](https://github.com/lucferbux/Taller-FrontEnd) to [CI/CD](https://github.com/lucferbux/Taller-CI-CD).
-- [Testing y Seguridad](https://github.com/lucferbux/Testing-Y-Seguridad): testing and secure development for web apps.
-- [Javascript-Course](https://github.com/lucferbux/Javascript-Course): JavaScript and TypeScript from the basics.
+### Apps
 
-## Technology Stack
+<table>
+  <tr>
+    <td width="76"><img src="assets/totp.svg" width="56" height="56" alt=""></td>
+    <td><b>TOTP Password</b><br>A private authenticator for iPhone, iPad and Mac, with no third-party code.<br><a href="https://apps.apple.com/app/id6742797604">App Store</a> · <a href="https://github.com/lucferbux/TOTP">Code</a></td>
+  </tr>
+  <tr>
+    <td width="76"><img src="assets/embalse.svg" width="56" height="56" alt=""></td>
+    <td><b>Embalse San Juan</b><br>The live level of Madrid's San Juan reservoir, on iPhone, iPad and Apple Watch.<br><a href="https://apps.apple.com/app/id6828988892">App Store</a> · <a href="https://github.com/lucferbux/embalse-san-juan">Code</a></td>
+  </tr>
+  <tr>
+    <td width="76"><img src="assets/ultrastar.svg" width="56" height="56" alt=""></td>
+    <td><b>Ultrastar Companion</b><br>Pick songs and share the queue on karaoke nights, from any phone.<br><a href="https://ultrastar-songs.web.app">Open the app</a> · <a href="https://github.com/lucferbux/Ultrastar-Songs">Code</a></td>
+  </tr>
+</table>
 
-<img alt="JavaScript" src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E"/> <img alt="TypeScript" src="https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white"/> <img alt="CSS3" src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white"/> <img alt="Python" src="https://img.shields.io/badge/python-%2314354C.svg?style=for-the-badge&logo=python&logoColor=white"/> <img alt="Swift" src="https://img.shields.io/badge/swift-%23FA7343.svg?style=for-the-badge&logo=swift&logoColor=white"/> <img alt="Kotlin" src="https://img.shields.io/badge/kotlin-%230095D5.svg?style=for-the-badge&logo=kotlin&logoColor=white"/> <img alt="Go" src="https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white"/> <img alt="React" src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB"/> <img alt="Angular" src="https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white"/> <img alt="Django" src="https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white"/> <img alt="Flask" src="https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white"/> <img alt="Figma" src="https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white"/> <img alt="Canva" src="https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white"/> <img alt="AWS" src="https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white"/> <img alt="Firebase" src="https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase"/> <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white" /> <img alt="Docker" src="https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white"/> <img alt="Kubernetes" src="https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white"/> <img alt="Ansible" src="https://img.shields.io/badge/ansible-%231A1918.svg?style=for-the-badge&logo=ansible&logoColor=white"/> <img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-%23F37626.svg?style=for-the-badge&logo=Jupyter&logoColor=white" /> <img alt="Debian" src="https://img.shields.io/badge/Debian-D70A53?style=for-the-badge&logo=debian&logoColor=white" /> <img alt="IOS" src="https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=ios&logoColor=white"> <img alt="GitHub Actions" src="https://img.shields.io/badge/githubactions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white"/> <img alt="Jenkins" src="https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white"/> <img alt="Postgres" src ="https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white"/> <img alt="MongoDB" src ="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white"/>
+### Writing and talks
 
+- [Serving LLMs on Kubernetes: the stack from GPU to request](https://lucferbux.dev/en/blog/llm-inference-kubernetes)
+- [Writing a Kubernetes operator in Go: what the reconcile loop actually promises](https://lucferbux.dev/en/blog/kubernetes-operators-kubebuilder)
+- [Harness engineering: the part of the agent that isn't the model](https://lucferbux.dev/en/blog/harness-engineering)
+- [Orchestrating AI models in Kubernetes](https://www.youtube.com/watch?v=zLpUJBU6sT4), KubeCon Europe 2025 (video)
 
-## Topics
+### Teaching
 
-💻 Web Development &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 🧠 Machine Learning
-
-📱 App Development &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 🔒 Security
-
-🎸 Music &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 📖 Books/Comics
+I direct the Full-Stack Development Master at Three Points and teach Agentic Development in the Master in AI at OBS Business School. My [full-stack web workshop](https://github.com/lucferbux/Taller-Docusaurus) and my [Go course for operators](https://github.com/lucferbux/golang-tutorial) are open to everyone.
