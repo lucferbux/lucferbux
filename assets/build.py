@@ -79,13 +79,13 @@ def hero(c, mobile):
         f'<rect x=".5" y=".5" width="{w - 1}" height="{h - 1}" rx="18" fill="url(#bg)" stroke="{c["edge"]}"/>',
         f'<g transform="translate({mark[0]} {mark[1]}) scale(.1166)"><circle cx="223" cy="223" r="223" fill="#000"/><path fill="url(#mk)" fill-rule="evenodd" d="{MARK}"/></g>',
         f'<text x="{tx}" y="{lines[0]}" font-size="{name}" font-weight="700" letter-spacing="-.9" fill="{c["ink"]}">Lucas Fernández</text>',
-        f'<text x="{tx}" y="{lines[1]}" font-size="{role}" font-weight="600" fill="{c["gold"]}">Tech lead, Red Hat OpenShift AI</text>',
-        f'<text x="{tx}" y="{lines[2]}" font-size="15.5" fill="{c["soft"]}">I build the platform that takes AI</text>',
-        f'<text x="{tx}" y="{lines[3]}" font-size="15.5" fill="{c["soft"]}">models to production on Kubernetes.</text>',
+        f'<text x="{tx}" y="{lines[1]}" font-size="{role}" font-weight="600" fill="{c["gold"]}">Software engineer, AI and cloud native</text>',
+        f'<text x="{tx}" y="{lines[2]}" font-size="15.5" fill="{c["soft"]}">I build platforms that run AI at scale,</text>',
+        f'<text x="{tx}" y="{lines[3]}" font-size="15.5" fill="{c["soft"]}">and apps people use every day.</text>',
         f'<g transform="{dg}">{diagram(c)}</g>',
     ]
     return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-labelledby="t">'
-            '<title id="t">Lucas Fernández, tech lead at Red Hat OpenShift AI. Diagram: a console, an operator and the models it keeps running.</title>'
+            '<title id="t">Lucas Fernández, software engineer, AI and cloud native. Diagram: a console, an operator and the models it keeps running.</title>'
             f'<style>{CSS.format(font=FONT)}</style><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="{c["bg1"]}"/><stop offset="1" stop-color="{c["bg2"]}"/></linearGradient>'
             '<linearGradient id="mk" x1="34.8" y1="62.7" x2="383.3" y2="334.5" gradientUnits="userSpaceOnUse"><stop stop-color="#f8f8f8"/><stop offset="1" stop-color="#e49c30"/></linearGradient></defs>'
             + "".join(body) + "</svg>\n")

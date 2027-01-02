@@ -3,11 +3,11 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-dark-mobile.svg">
   <source media="(max-width: 600px)" srcset="assets/hero-light-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img width="100%" alt="Lucas Fernández, tech lead at Red Hat OpenShift AI. I build the platform that takes AI models to production on Kubernetes." src="assets/hero-light.svg">
+  <img width="100%" alt="Lucas Fernández, software engineer, AI and cloud native. I build platforms that run AI at scale, and apps people use every day." src="assets/hero-light.svg">
 </picture>
 </p>
 
-I have spent the last five years at Red Hat building [OpenShift AI](https://github.com/opendatahub-io/odh-dashboard), from an eight-person prototype to a product. I work on the platform underneath it: Kubernetes operators, Go services, model serving and the console that brings them together. In my own time I make native apps, and I teach.
+I have been working in AI for five years, mostly on the part that gets models into production: Kubernetes operators, inference, Go services and the interfaces on top. I do that at Red Hat and in open source. In my own time I make native apps, write about what I learn, and teach.
 
 [Website](https://lucferbux.dev) · [Writing](https://lucferbux.dev/en/blog) · [LinkedIn](https://www.linkedin.com/in/lucferbux/)
 
